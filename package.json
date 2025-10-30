@@ -2,7 +2,8 @@
   "dependencies": {
     "html-to-image": "^1.11.13",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "reactflow": "^11.11.4"
   },
   "devDependencies": {
     "@types/react": "^19.0.2",
